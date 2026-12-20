@@ -259,8 +259,21 @@ button {
 
 .hero-cta-row {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 10px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.hero-cta-row .btn {
+  font-size: 13px;
+  padding: 0 6px;
+  white-space: nowrap;
+  letter-spacing: -0.02em;
+}
+
+.btn-youtube {
+  background: #1F1B1A;
+  color: #F5F1E8;
+  border: 1px solid rgba(255, 78, 69, 0.55);
 }
 
 .btn {
@@ -983,8 +996,9 @@ footer {
       </div>
 
       <div class="hero-cta-row">
-        <a class="btn btn-kakao" href="https://pf.kakao.com/_mxfxovK">카톡 1:1 상담</a>
+        <a class="btn btn-kakao" href="https://pf.kakao.com/_mxfxovK">카톡 상담</a>
         <a class="btn btn-gold" href="https://naver.me/xKETANRT">네이버 플레이스</a>
+        <a class="btn btn-youtube" href="https://youtube.com/channel/UCgjWEsxlw729ex22Plb_QyA?si=jWQhxkhI88_OJ-Ux">▶ 유튜브</a>
       </div>
     </div>
   </section>
