@@ -111,53 +111,37 @@ main, header, footer {
   padding: 0 20px;
 }
 
-/* Top Brand Header (Centered Editorial Wordmark) */
+/* Top Brand Header — Magazine Masthead (Typography Only) */
 .brand-header {
   max-width: var(--maxw);
   margin: 0 auto;
-  padding: 20px 20px 10px;
+  padding: 28px 20px 18px;
   text-align: center;
   position: relative;
 }
 
-.monogram {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  width: 46px;
-  height: 46px;
-  margin-bottom: 6px;
-}
-
 .brand-en {
   font-family: "Bodoni Moda", "Hahmlet", serif;
-  font-size: 20px;
-  letter-spacing: 0.16em;
-  font-weight: 500;
+  font-size: clamp(23px, 6.2vw, 28px);
+  font-weight: 400;
+  letter-spacing: 0.14em;
   color: var(--ink);
   line-height: 1.15;
 }
 
-.brand-sub-en {
-  font-family: "Barlow Condensed", "Pretendard", sans-serif;
-  font-size: 11px;
-  letter-spacing: 0.24em;
-  color: var(--accent);
-  margin-top: 2px;
-}
-
 .brand-ko {
-  font-size: 13px;
+  font-size: 12.5px;
+  font-weight: 400;
   color: var(--ink-soft);
-  margin-top: 6px;
-  letter-spacing: -0.01em;
+  letter-spacing: 0.02em;
+  margin-top: 7px;
 }
 
 .event-top-btn {
   display: inline-flex;
   align-items: center;
   gap: 5px;
-  margin-top: 10px;
+  margin-top: 12px;
   min-height: 32px;
   padding: 0 13px;
   border-radius: 999px;
@@ -1040,16 +1024,8 @@ footer {
 </svg>
 
 <header class="brand-header" id="top">
-  <div class="monogram" aria-hidden="true">
-    <svg viewBox="0 0 56 56" width="44" height="44" fill="none">
-      <circle cx="28" cy="28" r="24" stroke="#1C1A18" stroke-width="0.9" stroke-opacity="0.22"/>
-      <text x="28" y="34" text-anchor="middle" font-family="Bodoni Moda, Georgia, serif" font-size="18" letter-spacing="1" fill="#1C1A18">BIS</text>
-      <circle cx="28" cy="10" r="1.4" fill="#8F7652"/>
-    </svg>
-  </div>
   <div class="brand-en">BLACK IN SCALP</div>
-  <div class="brand-sub-en">SMP STUDIO</div>
-  <div class="brand-ko">블랙인스칼프SMP · 대표원장 박예빈</div>
+  <div class="brand-ko">대구두피문신 전문 · 대표원장 박예빈</div>
   <button class="event-top-btn" id="openEventBtn" type="button">10% 쿠폰 이벤트</button>
 </header>
 
