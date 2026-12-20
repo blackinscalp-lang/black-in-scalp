@@ -223,7 +223,7 @@ main, header, footer {
   }
 }
 
-/* Editorial Hero Photo Card */
+/* Editorial Hero Video Card + Clean Summary Below */
 .hero {
   padding: 18px 20px 10px;
   max-width: var(--maxw);
@@ -234,12 +234,12 @@ main, header, footer {
   position: relative;
   border-radius: 24px;
   overflow: hidden;
-  background: #23201D;
-  aspect-ratio: 4 / 3.95;
-  max-height: 440px;
+  background: #1A1918;
+  aspect-ratio: 590 / 760;
+  max-height: 520px;
   width: 100%;
-  box-shadow: 0 18px 44px rgba(28, 26, 24, 0.08);
-  border: 1px solid rgba(232, 226, 216, 0.7);
+  box-shadow: 0 18px 44px rgba(28, 26, 24, 0.10);
+  border: 1px solid rgba(232, 226, 216, 0.8);
 }
 
 .hero-card img,
@@ -253,42 +253,31 @@ main, header, footer {
   display: block;
 }
 
-.hero-scrim {
-  position: absolute;
-  inset: 0;
-  background: linear-gradient(
-    to bottom,
-    rgba(24, 21, 18, 0.0) 32%,
-    rgba(24, 21, 18, 0.48) 62%,
-    rgba(20, 18, 15, 0.84) 100%
-  );
-}
-
-.hero-overlay {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  padding: 20px 18px 18px;
-  color: #FFFFFF;
+.hero-summary {
+  margin-top: 12px;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 16px 16px 14px;
   text-align: center;
+  box-shadow: 0 8px 24px rgba(28, 26, 24, 0.03);
 }
 
 .hero-quote {
   font-size: 13.5px;
-  line-height: 1.55;
+  line-height: 1.56;
   font-weight: 400;
-  color: rgba(255, 255, 255, 0.94);
-  margin-bottom: 14px;
-  text-shadow: 0 1px 10px rgba(0, 0, 0, 0.28);
+  color: var(--ink-soft);
+  margin-bottom: 13px;
 }
 
 .hero-stats {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  border-top: 1px solid rgba(255, 255, 255, 0.28);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.28);
-  padding: 11px 0;
+  border-top: 1px solid var(--line);
+  padding-top: 12px;
 }
 
 .hero-stat {
@@ -296,23 +285,23 @@ main, header, footer {
 }
 
 .hero-stat + .hero-stat {
-  border-left: 1px solid rgba(255, 255, 255, 0.20);
+  border-left: 1px solid var(--line);
 }
 
 .hero-stat strong {
   display: block;
   font-family: "Barlow Condensed", "Pretendard", sans-serif;
-  font-size: 21px;
+  font-size: 22px;
   font-weight: 600;
-  letter-spacing: 0.02em;
+  letter-spacing: 0.01em;
   line-height: 1.15;
-  color: #FFFFFF;
+  color: var(--ink);
 }
 
 .hero-stat span {
   display: block;
   font-size: 11.5px;
-  color: rgba(255, 255, 255, 0.80);
+  color: var(--ink-muted);
   margin-top: 2px;
 }
 
@@ -1080,25 +1069,25 @@ footer {
   <div class="hero">
     <div class="hero-card">
       <video src="hero.mp4" poster="hero-poster.jpg" autoplay muted loop playsinline webkit-playsinline preload="auto" aria-label="블랙인스칼프SMP 대표원장 소개 영상"></video>
-      <div class="hero-scrim"></div>
-      <div class="hero-overlay">
-        <p class="hero-quote">
-          모든 시술은 1:1 맞춤 밀도 설계로 진행합니다.<br>
-          처음보다 N년 후가 더 자연스러운 결과를 담아요.
-        </p>
-        <div class="hero-stats">
-          <div class="hero-stat">
-            <strong>6년차</strong>
-            <span>두피문신 전문</span>
-          </div>
-          <div class="hero-stat">
-            <strong>1,800+</strong>
-            <span>대구 최다 누적</span>
-          </div>
-          <div class="hero-stat">
-            <strong>4.99</strong>
-            <span>네이버 리뷰 860</span>
-          </div>
+    </div>
+
+    <div class="hero-summary">
+      <p class="hero-quote">
+        모든 시술은 1:1 맞춤 밀도 설계로 진행합니다.<br>
+        처음보다 N년 후가 더 자연스러운 결과를 담아요.
+      </p>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <strong>6년차</strong>
+          <span>두피문신 전문</span>
+        </div>
+        <div class="hero-stat">
+          <strong>1,800+</strong>
+          <span>대구 최다 누적</span>
+        </div>
+        <div class="hero-stat">
+          <strong>4.99</strong>
+          <span>네이버 리뷰 860</span>
         </div>
       </div>
     </div>
